@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" role="img" aria-label="Dev Mistri, data analyst in Birmingham, UK. 8 analyses of real data, 1.17 million rows analysed.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#0a2a33"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1c2731" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+    .bar{transform-box:fill-box;transform-origin:50% 100%;animation:grow 1.2s cubic-bezier(.2,.8,.2,1) both}
+    .b2{animation-delay:.12s}.b3{animation-delay:.24s}.b4{animation-delay:.36s}.b5{animation-delay:.48s}
+    .fade{animation:fade 1s ease-out .6s both}
+    .cursor{animation:blink 1s steps(1) infinite}
+    @keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+    @keyframes fade{from{opacity:0}to{opacity:1}}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.bar,.fade,.cursor{animation:none}}
+  </style>
+  <rect width="860" height="330" rx="16" fill="url(#bg)"/>
+  <rect width="860" height="330" rx="16" fill="url(#grid)" opacity=".6"/>
+  <rect x=".5" y=".5" width="859" height="329" rx="15.5" fill="none" stroke="#30363d"/>
+
+  <text x="40" y="58" class="mono" font-size="14" fill="#e6edf3"><tspan fill="#7ee787">dev=&gt;</tspan> <tspan fill="#ff7b72">SELECT</tspan> * <tspan fill="#ff7b72">FROM</tspan> portfolio;<tspan class="cursor" fill="#2dd4bf">_</tspan></text>
+  <text x="38" y="122" class="sans" font-size="56" font-weight="700" fill="#e6edf3">Dev Mistri</text>
+  <text x="40" y="158" class="sans" font-size="21" font-weight="600" fill="#2dd4bf">Data Analyst · Birmingham, UK</text>
+  <text x="40" y="190" class="sans" font-size="14" fill="#8b949e">MSc Data &amp; AI · Python · SQL · statistics · Power BI · Tableau</text>
+
+  <g>
+    <line x1="596" y1="180.5" x2="820" y2="180.5" stroke="#30363d"/>
+    <rect class="bar" x="602" y="60" width="30" height="120" rx="3" fill="url(#bar)"/>
+    <rect class="bar b2" x="648" y="97.3" width="30" height="82.7" rx="3" fill="url(#bar)"/>
+    <rect class="bar b3" x="694" y="158.7" width="30" height="21.3" rx="3" fill="url(#bar)"/>
+    <rect class="bar b4" x="740" y="164" width="30" height="16" rx="3" fill="url(#bar)"/>
+    <rect class="bar b5" x="786" y="169.3" width="30" height="10.7" rx="3" fill="url(#bar)"/>
+    <g class="fade mono" font-size="11" fill="#e6edf3" text-anchor="middle">
+      <text x="617" y="52">45%</text>
+      <text x="663" y="89">31%</text>
+      <text x="709" y="151">8%</text>
+      <text x="755" y="156">6%</text>
+      <text x="801" y="161">4%</text>
+    </g>
+    <text class="sans fade" x="818" y="200" font-size="11" fill="#8b949e" text-anchor="end">Revenue share by customer segment · UK retail case</text>
+  </g>
+
+  <line x1="40" y1="226.5" x2="820" y2="226.5" stroke="#30363d"/>
+
+  <g class="sans">
+    <text x="40" y="276" font-size="30" font-weight="700" fill="#2dd4bf">8</text>
+    <text x="40" y="300" font-size="12.5" fill="#8b949e">analyses of real data</text>
+    <text x="235" y="276" font-size="30" font-weight="700" fill="#2dd4bf">1.17M</text>
+    <text x="235" y="300" font-size="12.5" fill="#8b949e">rows analysed</text>
+    <text x="430" y="276" font-size="30" font-weight="700" fill="#2dd4bf">0.984</text>
+    <text x="430" y="300" font-size="12.5" fill="#8b949e">ROC AUC on held-out data</text>
+    <text x="625" y="276" font-size="30" font-weight="700" fill="#2dd4bf">51%</text>
+    <text x="625" y="300" font-size="12.5" fill="#8b949e">of defaults in the riskiest 20%</text>
+  </g>
+</svg>

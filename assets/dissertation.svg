@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="412" viewBox="0 0 860 412" role="img" aria-label="MSc dissertation results on UNSW-NB15. Autoencoder only: ROC AUC 0.901, 76.3% of attacks caught, 9.8% false alarms. Supervised: 0.984, 98.4%, 26.4%. Hybrid: 0.984, 98.3%, 26.5%. The hybrid adds 0.020 ROC AUC with 50 labelled flows and nothing with all 175,341.">
+  <style>
+    .sans{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+    .bar{transform-box:fill-box;transform-origin:0 50%;animation:grow 1.1s cubic-bezier(.2,.8,.2,1) both}
+    .d1{animation-delay:.15s}.d2{animation-delay:.3s}
+    .fade{animation:fade .6s ease-out 1s both}
+    @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    @keyframes fade{from{opacity:0}to{opacity:1}}
+    @media (prefers-reduced-motion:reduce){.bar,.fade{animation:none}}
+  </style>
+  <rect width="860" height="412" rx="12" fill="#0d1117"/>
+  <rect x=".5" y=".5" width="859" height="411" rx="11.5" fill="none" stroke="#30363d"/>
+
+  <text x="32" y="44" class="mono" font-size="12" fill="#2dd4bf" letter-spacing="1.5">MSC DISSERTATION · UWTSD</text>
+  <text x="32" y="78" class="sans" font-size="23" font-weight="700" fill="#e6edf3">Can a detector catch an attack nobody has labelled yet?</text>
+  <text x="32" y="104" class="sans" font-size="13.5" fill="#8b949e">Autoencoder trained on normal traffic + supervised model · UNSW-NB15, 257,673 labelled network flows</text>
+
+  <rect x="32" y="127" width="12" height="12" rx="3" fill="#2dd4bf"/>
+  <text x="50" y="137.5" class="sans" font-size="12.5" fill="#c9d1d9">Attacks caught</text>
+  <rect x="160" y="127" width="12" height="12" rx="3" fill="#f78166"/>
+  <text x="178" y="137.5" class="sans" font-size="12.5" fill="#c9d1d9">False alarms (normal traffic flagged)</text>
+  <text x="828" y="137.5" class="sans" font-size="12.5" fill="#8b949e" text-anchor="end">ROC AUC</text>
+  <line x1="32" y1="152.5" x2="828" y2="152.5" stroke="#30363d"/>
+
+  <g class="sans" font-size="14" fill="#e6edf3">
+    <text x="32" y="190">Autoencoder only</text>
+    <text x="32" y="248">Supervised</text>
+    <text x="32" y="306" font-weight="700" fill="#2dd4bf">Hybrid</text>
+  </g>
+
+  <rect class="bar" x="200" y="170" width="366.2" height="14" rx="3" fill="#2dd4bf"/>
+  <rect class="bar" x="200" y="190" width="47" height="14" rx="3" fill="#f78166"/>
+  <rect class="bar d1" x="200" y="228" width="472.3" height="14" rx="3" fill="#2dd4bf"/>
+  <rect class="bar d1" x="200" y="248" width="126.7" height="14" rx="3" fill="#f78166"/>
+  <rect class="bar d2" x="200" y="286" width="471.8" height="14" rx="3" fill="#2dd4bf"/>
+  <rect class="bar d2" x="200" y="306" width="127.2" height="14" rx="3" fill="#f78166"/>
+
+  <g class="mono fade" font-size="12" fill="#e6edf3">
+    <text x="574" y="181.5">76.3%</text>
+    <text x="255" y="201.5">9.8%</text>
+    <text x="680" y="239.5">98.4%</text>
+    <text x="335" y="259.5">26.4%</text>
+    <text x="680" y="297.5">98.3%</text>
+    <text x="335" y="317.5">26.5%</text>
+  </g>
+  <g class="mono" font-size="16" text-anchor="end">
+    <text x="828" y="193" fill="#e6edf3">0.901</text>
+    <text x="828" y="251" fill="#e6edf3">0.984</text>
+    <text x="828" y="309" fill="#2dd4bf" font-weight="700">0.984</text>
+  </g>
+
+  <rect x="32" y="342" width="796" height="50" rx="8" fill="#2dd4bf" fill-opacity=".08"/>
+  <rect x="32" y="342" width="4" height="50" rx="2" fill="#2dd4bf"/>
+  <text x="50" y="362" class="sans" font-size="13.5" fill="#e6edf3"><tspan font-weight="700" fill="#2dd4bf">Finding:</tspan> the hybrid adds +0.020 ROC AUC when only 50 labelled flows are available,</text>
+  <text x="50" y="382" class="sans" font-size="13.5" fill="#e6edf3">and nothing with all 175,341. It only earns its keep before the labels arrive.</text>
+</svg>

@@ -1,45 +1,20 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1d3a,60:12507a,100:00b4a6&height=210&section=header&text=Dev%20Mistri&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%C2%B7%20Birmingham%2C%20UK&descSize=20&descAlignY=58" alt="Dev Mistri, Data Analyst, Birmingham UK" />
+  <a href="https://devmistri.co.uk/"><img src="./assets/header.svg" width="100%" alt="Dev Mistri, data analyst in Birmingham, UK. 8 analyses of real data, 1.17M rows analysed, 0.984 ROC AUC on held-out data, 51% of defaults found in the riskiest 20%." /></a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00B4A6&center=true&vCenter=true&width=640&lines=SELECT+insight+FROM+messy_data%3B;Python+%C2%B7+SQL+%C2%B7+Statistics+%C2%B7+Power+BI;8+analyses+of+real+data%2C+with+their+proof" alt="SELECT insight FROM messy_data" />
-</p>
-
-<p align="center">
-  <a href="https://devmistri.co.uk/"><img src="https://img.shields.io/badge/Portfolio-devmistri.co.uk-00b4a6?style=for-the-badge" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/dev-mistri-/"><img src="https://img.shields.io/badge/LinkedIn-Dev%20Mistri-0a66c2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://github.com/D3vxc/data-analysis-portfolio"><img src="https://img.shields.io/badge/Case%20studies-8-12507a?style=for-the-badge" alt="8 case studies" /></a>
+  <a href="https://devmistri.co.uk/"><img src="https://img.shields.io/badge/portfolio-devmistri.co.uk-2dd4bf?style=for-the-badge&labelColor=161b22" alt="Portfolio: devmistri.co.uk" /></a>
+  <a href="https://www.linkedin.com/in/dev-mistri-/"><img src="https://img.shields.io/badge/linkedin-dev%20mistri-58a6ff?style=for-the-badge&labelColor=161b22" alt="LinkedIn: Dev Mistri" /></a>
+  <a href="https://github.com/D3vxc/data-analysis-portfolio"><img src="https://img.shields.io/badge/case%20studies-8-f78166?style=for-the-badge&labelColor=161b22" alt="8 case studies" /></a>
 </p>
 
 ## 📊 whoami
 
-```sql
-SELECT * FROM analysts WHERE github = 'D3vxc';
-```
-
-| field | value |
-|:--|:--|
-| **name** | Dev Mistri |
-| **role** | Data analyst |
-| **education** | MSc Data and Artificial Intelligence, University of Wales Trinity Saint David |
-| **before** | Two years as a backend developer building APIs and data pipelines in Node.js, MongoDB and SQL |
-| **based in** | Birmingham, UK |
-| **status** | 🟢 Open to data analyst and graduate data roles |
-
-<sub>(1 row returned)</sub>
+<img src="./assets/whoami.svg" width="100%" alt="SQL console showing Dev Mistri's profile: data analyst, MSc Data and Artificial Intelligence from UWTSD, two years as a backend developer, based in Birmingham, open to data analyst and graduate data roles." />
 
 ## 🛡️ Featured: MSc dissertation
 
-**Can a detector catch an attack nobody has labelled yet?** A hybrid intrusion detection system that pairs an autoencoder trained only on normal traffic with a supervised model, tested on 257,673 labelled network flows from UNSW-NB15.
-
-| Model | ROC AUC | Attacks caught | False alarms |
-|:--|--:|--:|--:|
-| Autoencoder only | 0.901 | 76.3% | 9.8% |
-| Supervised | 0.984 | 98.4% | 26.4% |
-| **Hybrid** | **0.984** | **98.3%** | **26.5%** |
-
-> **The honest finding:** the hybrid adds 0.020 ROC AUC when only 50 labelled flows are available, and nothing once the full training set is used. It only earns its keep before the labels arrive.
+<a href="https://github.com/D3vxc/data-analysis-portfolio/tree/main/08-hybrid-intrusion-detection"><img src="./assets/dissertation.svg" width="100%" alt="Dissertation results on UNSW-NB15: the hybrid model matches the supervised model at 0.984 ROC AUC and catches 98.3% of attacks, with 26.5% false alarms. It adds 0.020 ROC AUC only when labels are scarce." /></a>
 
 📓 [Notebook](https://github.com/D3vxc/data-analysis-portfolio/blob/main/08-hybrid-intrusion-detection/analysis.ipynb) · 📄 [Write-up and limitations](https://github.com/D3vxc/data-analysis-portfolio/tree/main/08-hybrid-intrusion-detection)
 
@@ -62,15 +37,16 @@ SELECT question, method, finding FROM case_studies;
 ## 🧰 Toolkit
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/XGBoost-1f6feb?style=flat-square" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau" />
+  <img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-161b22?style=for-the-badge&logo=sqlite&logoColor=7ec8e3" alt="SQL" />
+  <img src="https://img.shields.io/badge/pandas-161b22?style=for-the-badge&logo=pandas&logoColor=E70488" alt="pandas" />
+  <img src="https://img.shields.io/badge/NumPy-161b22?style=for-the-badge&logo=numpy&logoColor=4DABCF" alt="NumPy" />
+  <img src="https://img.shields.io/badge/scikit--learn-161b22?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/XGBoost-161b22?style=for-the-badge" alt="XGBoost" />
+  <img src="https://img.shields.io/badge/Jupyter-161b22?style=for-the-badge&logo=jupyter&logoColor=F37626" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Power%20BI-161b22?style=for-the-badge" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Tableau-161b22?style=for-the-badge" alt="Tableau" />
+  <img src="https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
 </p>
 
 | Area | Tools |
@@ -105,5 +81,5 @@ SELECT question, method, finding FROM case_studies;
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b4a6,40:12507a,100:0b1d3a&height=110&section=footer" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:0d1117&height=110&section=footer" width="100%" alt="" />
 </p>
